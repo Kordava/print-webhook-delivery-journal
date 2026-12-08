@@ -1,0 +1,21 @@
+{
+  "status": "delivered",
+  "journal": [
+    {
+      "event": "job-6",
+      "tick": 0,
+      "http": 503,
+      "valid_signature": true
+    },
+    {
+      "event": "job-6",
+      "tick": 5,
+      "http": 200,
+      "valid_signature": true
+    }
+  ],
+  "received": [
+    "job-6"
+  ],
+  "utf8_body": "{\"id\":\"job-6\",\"title\":\"Печать готова\"}"
+}

@@ -1,0 +1,14 @@
+{
+  "event": {
+    "id": "job-6",
+    "title": "Печать готова"
+  },
+  "failures": 1,
+  "max_attempts": 3,
+  "delay": 5,
+  "ticks": [
+    0,
+    3,
+    5
+  ]
+}
